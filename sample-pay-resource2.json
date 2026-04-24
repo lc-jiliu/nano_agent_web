@@ -1,0 +1,15 @@
+{
+  "op": "pay_resource",
+  "resource": {
+    "url": "http://127.0.0.1:5050/market",
+    "method": "GET",
+    "headers": {}
+  },
+  "wallet": {
+    "private_key": "0xYOUR_PRIVATE_KEY"
+  },
+  "payment": {
+    "max_amount": 2000,
+    "timeout_ms": 10000
+  }
+}

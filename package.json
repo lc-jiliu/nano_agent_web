@@ -1,0 +1,27 @@
+{
+  "name": "nano-agent-py-circle-bridge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "circle:bridge": "node scripts/circle_gateway_bridge.mjs",
+    "circle:bridge:ts": "node --env-file=.env --import=tsx scripts/circle_gateway_bridge.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  },
+  "dependencies": {
+    "@circle-fin/x402-batching": "^3.0.2",
+    "@x402/core": "^2.10.0",
+    "@x402/evm": "^2.10.0",
+    "viem": "^2.48.4"
+  },
+  "version": "1.0.0",
+  "description": "A budget-aware AI agent that thinks, acts, **earns**, and **spends** — dynamically adjusting reasoning depth, model tier, tool usage, and agent delegation against a USDC-like wallet.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
