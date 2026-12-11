@@ -1,6 +1,6 @@
-# nano-agent (Python)
+# Agent Economy
 
-A budget-aware AI agent that thinks, acts, **earns**, and **spends** — dynamically adjusting reasoning depth, model tier, tool usage, and agent delegation against a USDC-like wallet.
+A budget-aware AI agent that thinks, acts, **earns**, and **spends** — dynamically adjusting reasoning depth, model tier, tool usage, and agent delegation against a USDC-like wallet.  It is the first step towards an economic model where autonomous AI agents act on behalf of people, businesses, or other agents—discovering services, negotiating or executing agreements, and spending or receiving money within set budgets and permissions. They run multi-step workflows and transact directly with one another at machine speed with strong guardrails.
 
 The project is built around the **Nano Payments on Arc / Circle Gateway Nanopayments** story: every useful action can be represented as a priced service call. Local runs use a deterministic payment simulator; configured external x402 providers can be paid through Circle Gateway using the Node bridge.
 
